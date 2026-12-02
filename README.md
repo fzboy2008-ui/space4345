@@ -1,18 +1,21 @@
-# The Ancient Middle East — 20 Page Visual Atlas
+# The Ancient Middle East — 20-page book-style atlas
 
-A complete 20-page responsive presentation made with vanilla HTML, CSS and JavaScript.
+A responsive, vanilla HTML/CSS/JS presentation.
 
-## Pages
-1. Cover: The Ancient Middle East
-2. Stylized world map with Middle East highlighted
-3. Region overview with underline accent
-4–10. Mesopotamia, Levant, Anatolia, Ancient Egypt, Persia, Arabian Peninsula, Gulf & Trade
-11–20. Ten archaeology / historical image pages with captions and Wikimedia Commons source links
+## Page order
+1. Book-cover-style title page
+2. World map with the Middle East highlighted
+3. Middle East area map with circle markers, pointer arrows and notes
+4. Countries of the region with numbered map callouts and information
+5. Ancient states / provinces with numbered map callouts and information
+6. Famous places with numbered references and descriptions
+7. Chapter cover: Beyond the Monuments
+8–20. 13 visual history pages, each with 4 picture panels, captions and related text (culture, trade, writing, architecture, beliefs, empires, archaeology, etc.)
 
 ## Navigation
-Bottom arrows, keyboard ← → / space, touch swipe, and an index drawer to jump to any page.
+Bottom arrows, keyboard left/right and space, mobile swipe, and a contents panel.
 
-## Publish on GitHub Pages
-Upload `index.html`, `style.css`, and `app.js` to your repository root. In Settings → Pages, select your main branch and root folder.
+## Publish
+Upload `index.html`, `style.css`, and `app.js` to your GitHub repository root and enable GitHub Pages.
 
-The map is illustrative, not a precise political or archaeological boundary map. Image pages use Wikimedia Commons file URLs and require an internet connection; source links remain available if an image fails to load.
+Images are linked to Wikimedia Commons file pages through Special:FilePath and need internet access. If a file name is unavailable, a designed fallback panel appears. The map is illustrative and not to scale; historical borders and names changed over time.
